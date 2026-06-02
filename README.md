@@ -5,6 +5,8 @@ Con experiencia práctica en desarrollo backend (Python, Django) y bases de dato
 
 ### 🌱 Actualmente aprendiendo
 - Ciencia de la Decisión
+- Circuitos logicos
+- Desarrollo de aplicaciones móviles
 
 ### 💻 Top Skills
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=django,python,sqlserver,vscode,excel&theme=light)
